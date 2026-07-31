@@ -1,0 +1,6 @@
+{
+  "name": "Nexus - Mini Social Media Platform",
+  "description": "A modern, full-stack mini social media platform with user authentication, profile customization, post creation with images, likes, comments, follow/unfollow system, search, activity notifications, and dark/light modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
